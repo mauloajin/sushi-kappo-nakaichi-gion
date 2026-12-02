@@ -1,0 +1,41 @@
+{
+  "checkedAt": "2026-12-02",
+  "google": {
+    "index": 3,
+    "cid": "4297036806722902301",
+    "name": "割烹 なか一 祇園｜Kyoto",
+    "address": "〒605-0074 京都府京都市東山区祇園町南側５７０−１９６",
+    "phone": "075-531-2778",
+    "hours": "昼12:00〜14:00／夜17:00〜22:00",
+    "closed": "日曜日"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=4297036806722902301",
+    "https://sushikappo-nakaichi.com/",
+    "https://restaurant.ikyu.com/115884",
+    "https://r.gnavi.co.jp/9s8x3k8z0000/menu5/",
+    "https://tabelog.com/kyoto/A2601/A260301/26001409/dtlmap/"
+  ],
+  "photoSource": {
+    "folder": "1pMboLltI253f8aJ8jncw3nldPipf_PJg",
+    "hero": {
+      "driveId": "1JX12Gosh0hArP1iCQxYf0VzOnd2Prndi",
+      "title": "IMG_5841.PNG",
+      "width": 1179,
+      "height": 860
+    },
+    "detail": {
+      "driveId": "1-H0N_SCfj6oOS1jKrBXbLwQmnfvvonck",
+      "title": "IMG_5678.JPG",
+      "width": 1600,
+      "height": 1200
+    }
+  },
+  "omissions": [
+    "営業開始・休日はGoogle公開情報の17時開始/日曜休を採用。",
+    "料金の税・サービス料込み条件が媒体で異なるためコース金額は予約プランへ案内。",
+    "公式Instagram未確認のため追加しない。"
+  ],
+  "sourcePriority": "Google Maps current public name and basic fields; official and booking pages for details",
+  "instagramDirectProfileVerified": false
+}
